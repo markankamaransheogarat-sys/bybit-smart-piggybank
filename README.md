@@ -9,6 +9,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 [![CI/CD Pipeline](https://github.com/markankamaransheogarat-sys/bybit-smart-piggybank/actions/workflows/test.yml/badge.svg)](https://github.com/markankamaransheogarat-sys/bybit-smart-piggybank/actions)
+[![markankamaransheogarat-sys/bybit-smart-piggybank MCP server](https://glama.ai/mcp/servers/markankamaransheogarat-sys/bybit-smart-piggybank/badges/score.svg)](https://glama.ai/mcp/servers/markankamaransheogarat-sys/bybit-smart-piggybank)
 
 **An autonomous, algorithmic portfolio accumulation engine for building a classical crypto basket (BTC, ETH, SOL) on Bybit Spot. Features dynamic dip-buying, profit harvesting back into reserve, automated risk management, real-time Web Dashboard, and native AI operator support via MCP.**
 
